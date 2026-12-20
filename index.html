@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Орбита — Мои задачи</title>
+<link rel="stylesheet" href="/style.css"><script defer src="/app.js"></script>
+</head><body>
+<header><div class="wrap bar">
+<strong><svg width="35" height="35" viewBox="0 0 36 36" fill="none"><circle cx="18" cy="18" r="11" fill="#ad91ff"/><ellipse cx="18" cy="18" rx="18" ry="6" stroke="currentColor" stroke-width="2" transform="rotate(-35 18 18)"/><circle cx="29" cy="7" r="3" fill="#ffb5a2"/></svg>Орбита</strong>
+<span id="status">Подключение…</span><button id="theme" aria-label="Сменить тему" title="Сменить тему"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button>
+</div></header>
+<main class="wrap">
+<section class="hero">
+<time></time><h1>Мои задачи</h1>
+<div class="stats"><span id="summary"></span><b id="percent"></b></div>
+<div class="track"><div id="progress"></div></div>
+</section>
+<form><input aria-label="Название задачи" placeholder="Что нужно сделать?" maxlength="120" required autocomplete="off">
+<label><i></i><select aria-label="Категория"><option>Личное</option><option>Учёба</option><option>Работа</option></select></label>
+<button class="add"><span>＋</span> Добавить</button></form>
+<nav aria-label="Фильтр задач"><button>Все <small></small></button><button>Активные <small></small></button><button>Готовые <small></small></button></nav>
+<p id="error" role="alert" hidden></p>
+<ul></ul>
+<template><li><button class="check"><svg viewBox="0 0 24 24"><path d="m5 12 4 4 10-10"/></svg></button><span class="title"></span><span class="tag"></span><button class="remove" title="Удалить задачу"><svg viewBox="0 0 24 24"><path d="M4 6h16M9 6V3h6v3m-9 0 1 15h10l1-15M10 10v7m4-7v7"/></svg></button></li></template>
+<dialog><h2>Удалить задачу?</h2><p></p><button id="cancel">Отмена</button><button id="confirm">Удалить</button></dialog>
+</main></body></html>
